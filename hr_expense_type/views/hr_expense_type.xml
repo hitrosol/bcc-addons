@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2022 BUSINESS CYCLE CONSULTING
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record model="ir.ui.view" id="hr_expense_type_form_view">
+        <field name="name">
+            hr.expense.type.form (in hr_expense_type)
+        </field>
+        <field name="model">hr.expense.type</field>
+        <field name="arch" type="xml">
+            <form string="Business Travel Types">
+                <group>
+                    <field name="name" />
+                    <field name="ref" />
+                </group>
+                <group>
+                    <field name="company_id" />
+                </group>
+            </form>
+        </field>
+    </record>
+    <record model="ir.ui.view" id="hr_expense_type_search_view">
+        <field name="name">
+            hr.expense.type.search (in hr_expnse_type)
+        </field>
+        <field name="model">hr.expense.type</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" />
+            </search>
+        </field>
+    </record>
+    <record model="ir.ui.view" id="hr_expense_type_tree_view">
+        <field name="name">
+            hr.expense.type.tree (in hr_expense_type)
+        </field>
+        <field name="model">hr.expense.type</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name" />
+                <field name="ref" />
+                <field name="company_id" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+    <record model="ir.actions.act_window" id="hr_expense_type_act_window">
+        <field name="name">Business Travel Types</field>
+        <field name="res_model">hr.expense.type</field>
+        <field name="view_mode">tree,form</field>
+        <field name="domain">[]</field>
+        <field name="context">{}</field>
+    </record>
+    <menuitem
+        action="hr_expense_type_act_window"
+        id="menu_hr_expense_type"
+        name="Travel Types"
+        parent="hr_expense.menu_hr_expense_configuration"
+    />
+</odoo>

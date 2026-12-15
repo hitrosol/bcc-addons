@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2020 Business Cycle Consulting.
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="mis_report_style_l10n_id_sak_base" model="mis.report.style">
+      <field name="name">l10n_id_sak base</field>
+      <field name="dp_inherit" eval="0"/>
+      <field name="dp">2</field>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l0" model="mis.report.style">
+      <field name="name">l10n_id_sak l0</field>
+      <field name="background_color_inherit" eval="1"/>
+      <field name="background_color">#eceeef</field>
+      <field name="color_inherit" eval="0"/>
+      <field name="color">#477900</field>
+      <field name="font_weight_inherit" eval="0"/>
+      <field name="font_weight">bold</field>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l1" model="mis.report.style">
+      <field name="name">l10n_id_sak l1</field>
+      <field name="background_color_inherit" eval="0"/>
+      <field name="background_color">#e2eff9</field>
+      <field name="font_weight_inherit" eval="0"/>
+      <field name="font_weight">bold</field>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l1i" model="mis.report.style">
+      <field name="name">l10n_id_sak l1i</field>
+      <field name="background_color_inherit" eval="0"/>
+      <field name="background_color">#f0b2d6</field>
+      <field name="font_weight_inherit" eval="0"/>
+      <field name="font_weight">bold</field>
+      <field name="font_style_inherit" eval="0"/>
+      <field name="font_style">italic</field>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l2" model="mis.report.style">
+      <field name="name">l10n_id_sak l2</field>
+      <field name="indent_level_inherit" eval="False" />
+      <field name="indent_level">1</field>      
+      <field name="font_weight_inherit" eval="0"/>
+      <field name="font_weight">bold</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l2i" model="mis.report.style">
+      <field name="name">l10n_id_sak l2i</field>
+      <field name="background_color_inherit" eval="0"/>
+      <field name="background_color">#f7d8ea</field>
+      <field name="font_weight_inherit" eval="0"/>
+      <field name="font_weight">bold</field>
+      <field name="font_style_inherit" eval="0"/>
+      <field name="font_style">italic</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l3" model="mis.report.style">
+      <field name="name">l10n_id_sak l3</field>
+      <field name="indent_level_inherit" eval="0"/>
+      <field name="indent_level">2</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l3i" model="mis.report.style">
+      <field name="name">l10n_id_sak l3i</field>
+      <field name="indent_level_inherit" eval="0"/>
+      <field name="indent_level">2</field>
+      <field name="font_style_inherit" eval="0"/>
+      <field name="font_style">italic</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l4" model="mis.report.style">
+      <field name="name">l10n_id_sak l4</field>
+      <field name="indent_level_inherit" eval="0"/>
+      <field name="indent_level">3</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l4i" model="mis.report.style">
+      <field name="name">l10n_id_sak l4i</field>
+      <field name="indent_level_inherit" eval="0"/>
+      <field name="indent_level">3</field>
+      <field name="font_style_inherit" eval="0"/>
+      <field name="font_style">italic</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l5" model="mis.report.style">
+      <field name="name">l10n_id_sak l5</field>
+      <field name="indent_level_inherit" eval="0"/>
+      <field name="indent_level">4</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l5i" model="mis.report.style">
+      <field name="name">l10n_id_sak l5i</field>
+      <field name="indent_level_inherit" eval="0"/>
+      <field name="indent_level">4</field>
+      <field name="font_style_inherit" eval="0"/>
+      <field name="font_style">italic</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l6" model="mis.report.style">
+      <field name="name">l10n_id_sak l6</field>
+      <field name="indent_level_inherit" eval="0"/>
+      <field name="indent_level">4</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+
+    <record id="mis_report_style_l10n_id_sak_l6i" model="mis.report.style">
+      <field name="name">l10n_id_sak l6i</field>
+      <field name="indent_level_inherit" eval="0"/>
+      <field name="indent_level">4</field>
+      <field name="font_style_inherit" eval="0"/>
+      <field name="font_style">italic</field>
+      <field name="hide_empty_inherit" eval="0"/>
+      <field name="hide_empty" eval="1"/>
+    </record>
+</odoo>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2022 Business Cycle Consulting
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+    <record model="hr.expense.type" id="hr_expense_type_sa">
+        <field name="name">Near Town Business Travel</field>
+        <field name="ref">NTBT</field>
+    </record>
+</odoo>

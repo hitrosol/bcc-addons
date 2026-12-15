@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="crm_funding_source1" model="crm.funding.source">
+            <field name="name">APBN</field>
+        </record>
+        <record id="crm_funding_source2" model="crm.funding.source">
+            <field name="name">APBD</field>
+        </record>
+        <record id="crm_funding_source3" model="crm.funding.source">
+            <field name="name">Private</field>
+        </record>
+
+        <record id="crm_product_group1" model="crm.product.group">
+            <field name="name">Maestro</field>
+        </record>
+        <record id="crm_product_group2" model="crm.product.group">
+            <field name="name">Miah</field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="crm_lead_view_form_inherit_funding" model="ir.ui.view">
+            <field name="name">crm.lead.form</field>
+            <field name="model">crm.lead</field>
+            <field name="inherit_id" ref="crm.crm_lead_view_form"/>
+            <field name="arch" type="xml">
+                    <field name="tag_ids" position="after">
+                        <field name="product_group_id"/>
+                        <field name="funding_source_id" />
+                    </field>
+            </field>
+        </record>
+
+        <record id="quick_create_opportunity_form_inherit_funding" model="ir.ui.view">
+            <field name="name">crm.lead.form.quick_create</field>
+            <field name="model">crm.lead</field>
+            <field name="inherit_id" ref="crm.quick_create_opportunity_form"/>
+            <field name="arch" type="xml">
+                <field name="company_currency" position="after">
+                    <field name="product_group_id" optional="show"/>
+                    <field name="funding_source_id" />
+                </field>
+            </field>
+        </record>
+
+        <record id="crm_case_tree_view_oppor_inherit_funding" model="ir.ui.view">
+            <field name="name">crm.lead.tree.opportunity.inherit.funding</field>
+            <field name="model">crm.lead</field>
+            <field name="inherit_id" ref="crm.crm_case_tree_view_oppor"/>
+            <field name="arch" type="xml">
+                <field name="name" position="after">
+                    <field name="product_group_id" optional="show"/>
+                    <field name="funding_source_id" optional="show"/>
+                </field>
+            </field>
+        </record>
+
+        <record id="crm_case_tree_view_leads_inherit_funding" model="ir.ui.view">
+            <field name="name">crm.lead.tree.lead.inherit.funding</field>
+            <field name="model">crm.lead</field>
+            <field name="inherit_id" ref="crm.crm_case_tree_view_leads"/>
+            <field name="arch" type="xml">
+                <field name="name" position="after">
+                    <field name="product_group_id" optional="show"/>
+                    <field name="funding_source_id" optional="show"/>
+                </field>
+            </field>
+        </record>
+
+        <record id="product_group_config_action" model="ir.actions.act_window">
+           <field name="name">Crm Product Group</field>
+           <field name="res_model">crm.product.group</field>
+           <field name="context">{}</field>
+           <field name="domain">[]</field>
+           <field name="view_mode">tree,form</field>
+       </record>
+
+        <record id="crm_funding_source_config_action" model="ir.actions.act_window">
+           <field name="name">Opportunity Funding Source</field>
+           <field name="res_model">crm.funding.source</field>
+           <field name="context">{}</field>
+           <field name="domain">[]</field>
+           <field name="view_mode">tree,form</field>
+       </record>
+
+        <menuitem
+            id="crm_team_config_product_group"
+            name="Product Group"
+            parent="crm.crm_menu_config"
+            action="product_group_config_action"
+            sequence="48"/>
+
+        <menuitem
+            id="crm_team_config_expense_source"
+            name="Funding Source"
+            parent="crm.crm_menu_config"
+            action="crm_funding_source_config_action"
+            sequence="49"/>
+
+    </data>
+</odoo>

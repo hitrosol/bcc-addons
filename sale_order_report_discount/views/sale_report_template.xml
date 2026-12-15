@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_saleorder_document_ext" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//t[@t-set='address']" position="replace" >
+           <t/>
+
+        </xpath>
+        <xpath expr="//t[@t-if='doc.partner_shipping_id == doc.partner_invoice_id
+                             and doc.partner_invoice_id != doc.partner_id
+                             or doc.partner_shipping_id != doc.partner_invoice_id']" position="replace">
+             <t>
+                 <div class="mt16">
+                     <strong>Kepada Yth:</strong>
+                     <div>
+                         <span t-field="doc.partner_id"/>
+
+                     </div>
+                     <div>
+                         <t t-if="doc.partner_id.street">
+                            <span t-field="doc.partner_id.street"/>
+                         </t>
+                     </div>
+                 </div>
+                 <div class="oe_structure"/>
+            </t>
+        </xpath>
+
+
+
+        <xpath expr="//t[@t-set='display_discount']" position="replace">
+             <t t-set="display_discount" t-value="doc.print_no_disc"/>
+        </xpath>
+
+        <xpath expr="//div[@t-if='doc.user_id.name']" position="replace">
+             <div t-if="doc.user_id.name" class="col-auto col-3 mw-100 mb-2">
+                    <strong>Salesperson:</strong>
+                   <p class="m-0">
+                       <span t-field="doc.user_id" />
+                       <t t-if="doc.user_id.partner_id and doc.user_id.partner_id.phone">
+                           <span> - </span>
+                           <span t-field="doc.user_id.partner_id.phone" />
+                       </t>
+
+                   </p>
+
+                </div>
+        </xpath>
+
+    </template>
+</odoo>

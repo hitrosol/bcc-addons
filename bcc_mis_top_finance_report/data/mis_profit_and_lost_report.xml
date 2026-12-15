@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+   <data>
+      <record id="mis_report_l10n_id_sak_income_statement_detail" model="mis.report">
+         <field name="name">Template Laba Rugi</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_base"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_1_0" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">str</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">10</field>
+         <field name="name">id_4_1_0</field>
+         <field name="description">PENDAPATAN</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l1"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_1_1" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">30</field>
+         <field name="name">id_4_1_1</field>
+         <field name="description">Penjualan Barang (Bersih)</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">-balp[40-0%,40-1%,40-2%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_1_2" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">35</field>
+         <field name="name">id_4_1_2</field>
+         <field name="description">Penjualan Jasa (Bersih)</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">-balp[41-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_1_3" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">40</field>
+         <field name="name">id_4_1_3</field>
+         <field name="description">Pendapatn Lain-lain</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">-balp[42-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>      
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_1_99" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">50</field>
+         <field name="name">id_4_1_99</field>
+         <field name="description">Total Pendapatan</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2i"/>
+         <field name="expression">id_4_1_1+id_4_1_2+id_4_1_3</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_5_0" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">str</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">80</field>
+         <field name="name">id_4_5_0</field>
+         <field name="description">HPP</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l1"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_5_1" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">85</field>
+         <field name="name">id_4_5_1</field>
+         <field name="description">Biaya Pokok Pembelian</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l1"/>
+         <field name="expression">+balp[50-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_5_2" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">90</field>
+         <field name="name">id_4_5_2</field>
+         <field name="description">Biaya Pengiriman</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l1"/>
+         <field name="expression">+balp[51-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_5_99" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">125</field>
+         <field name="name">id_4_5_99</field>
+         <field name="description">TOTAL HPP</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l1i"/>
+         <field name="expression">id_4_5_1+id_4_5_2</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>                  
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_4_9_99" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">150</field>
+         <field name="name">id_4_9_99</field>
+         <field name="description">LABA KOTOR</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2i"/>
+         <field name="expression">+id_4_1_99-id_4_5_99</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_0_0" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">str</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">160</field>
+         <field name="name">id_5_0_0</field>
+         <field name="description">BEBAN USAHA</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_1_0" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">str</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">165</field>
+         <field name="name">id_5_1_0</field>
+         <field name="description">Beban Pemasaran, Umum, dan Adm</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l3"/>
+      </record>      
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_1_1" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">170</field>
+         <field name="name">id_5_1_1</field>
+         <field name="description">Biaya Pemasaran</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">+balp[60-0%,]</field>         
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>         
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_1_2" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">175</field>
+         <field name="name">id_5_1_2</field>
+         <field name="description">Biaya Penyusutan dan Amortisasi</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">+balp[64-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_1_3" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">180</field>
+         <field name="name">id_5_1_3</field>
+         <field name="description">Gaji dan Tunjangan Karyawan</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">+balp[61-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_1_4" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">185</field>
+         <field name="name">id_5_1_4</field>
+         <field name="description">Beban Utiliti, Adm, Sewa, dan Lainnya</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">+balp[62-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>      
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_1_5" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">190</field>
+         <field name="name">id_5_1_5</field>
+         <field name="description">Repair dan Maintenance Expense</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">+balp[63-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_1_99" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">200</field>
+         <field name="name">id_5_1_99</field>
+         <field name="description">Total Beban Pemasaran, Umum, dan Adm</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2i"/>
+         <field name="expression">id_5_1_1+id_5_1_2+id_5_1_3+id_5_1_4+id_5_1_5</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>                              
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_5_9_99" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">240</field>
+         <field name="name">id_5_9_99</field>
+         <field name="description">TOTAL BEBAN USAHA</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2i"/>
+         <field name="expression">id_5_1_99</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>      
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_6_9_99" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">245</field>
+         <field name="name">id_6_9_99</field>
+         <field name="description">LABA (RUGI) OPERASI</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">id_4_9_99-id_5_9_99</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_7_0_0" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">str</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">250</field>
+         <field name="name">id_7_0_0</field>
+         <field name="description">PENDAPATAN DAN BEBAN LAIN</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+      </record>            
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_7_1_99" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">255</field>
+         <field name="name">id_7_1_99</field>
+         <field name="description">Pendapatn Lain</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">-balp[71-%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>         
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_7_2_99" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">280</field>
+         <field name="name">id_7_2_99</field>
+         <field name="description">Beban Lain</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">+balp[72-0%,72-2%,72-3%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>         
+      </record>         
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_8_1_1" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">290</field>
+         <field name="name">id_8_1_1</field>
+         <field name="description">LABA (RUGI) SEBELUM PAJAK</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2i"/>
+         <field name="expression">id_6_9_99+id_7_1_99-id_7_2_99</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>         
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_8_1_2" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">300</field>
+         <field name="name">id_8_1_2</field>
+         <field name="description">Beban Bunga</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">balp[72-1%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_8_1_3" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">310</field>
+         <field name="name">id_8_1_3</field>
+         <field name="description">Beban Pajak</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2"/>
+         <field name="expression">balp[90-0%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_8_3_1" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">320</field>
+         <field name="name">id_8_3_1</field>
+         <field name="description">LABA (RUGI) SETELAH BUNGA dan PAJAK</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2i"/>
+         <field name="expression">id_8_1_1-id_8_1_2-id_8_1_3</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_9_1_1" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">330</field>
+         <field name="name">id_9_1_1</field>
+         <field name="description">Pendapatan Komprehensif Lain</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2i"/>
+         <field name="expression">balp[90-5%,]</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+      <record id="mis_report_kpi_l10n_id_sak_income_statement_detail_9_9_9" model="mis.report.kpi">
+         <field name="report_id" ref="mis_report_l10n_id_sak_income_statement_detail"/>
+         <field name="type">num</field>
+         <field name="compare_method">pct</field>
+         <field name="sequence">390</field>
+         <field name="name">id_9_9_9</field>
+         <field name="description">TOTAL PENDAPATAN KOMPREHENSIF</field>
+         <field name="style_id" ref="mis_report_style_l10n_id_sak_l2i"/>
+         <field name="expression">id_8_3_1+id_9_1_1</field>
+         <field name="auto_expand_accounts">True</field>
+         <field name="auto_expand_accounts_style_id" ref="mis_report_style_l10n_id_sak_l3i"/>
+      </record>
+   </data>
+</odoo>

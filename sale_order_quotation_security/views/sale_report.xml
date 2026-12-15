@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="sale.action_report_saleorder" model="ir.actions.report">
+            <field name="groups_id" eval="[(4, ref('sale_order_quotation_security.group_send_quotation'))]"/>            
+        </record>
+    </data>
+</odoo>
+
